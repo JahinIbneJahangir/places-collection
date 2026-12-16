@@ -8,10 +8,12 @@ A small React app (Vite + react-router-dom) that lists famous places in Chittago
 
 ## Run it
 
-
+```bash
 npm install
 npm run dev
+```
 
+## What was hardest
 
 ## What was hardest
 
